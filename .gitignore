@@ -1,0 +1,13 @@
+# Build folders
+target/
+build/
+
+# IntelliJ IDEA settings
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Logs and databases
+*.log
