@@ -66,3 +66,39 @@ mvn spring-boot:run
 * **Security & Authentication:** Integration of Spring Security with JWT (JSON Web Tokens) to support Role-Based Access Control (RBAC) for Admin and Cashier profiles.
 * **Data Analytics:** Integration with reporting tools to provide real-time sales forecasting and inventory turnover metrics.
 * **Audit Logging:** Implementation of detailed transaction history logging for improved accountability and record-keeping.
+
+## Software Testing & Quality Assurance
+
+Performed manual functional testing of the FreshMart billing
+and inventory management system.
+
+| Test Case | Result |
+|---|---|
+| Valid purchase and billing | Pass |
+| Exact available stock quantity | Pass |
+| Insufficient stock validation | Pass |
+| Multiple-item transaction validation | Pass |
+| Low-stock boundary value analysis | Pass |
+| Invoice retrieval using phone number | Pass |
+
+### Testing Summary
+
+- Manual test cases executed: 6
+- Passed: 6
+- Failed: 0
+- Pass rate for tested scenarios: 100%
+- Screenshot evidence: 20
+
+### Testing Techniques
+
+- Manual Functional Testing
+- Positive and Negative Testing
+- Boundary Value Analysis
+- Inventory Consistency Validation
+- Test Case Documentation
+
+### Testing Documentation
+
+[View Manual Testing Report with Screenshot Evidence (PDF)](FreshMart%20Manual%20Test%20Report.pdf)
+
+**Manual Testing Performed By:** Krithi U Kotian
